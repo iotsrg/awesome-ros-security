@@ -366,6 +366,7 @@ Reading:
 - [RoboPAIR LLM-controlled robot jailbreaking (UPenn, 2024)](https://robopair.org/)
 - [LiDAR Spoofing Research, Cao et al.](https://arxiv.org/abs/1907.06826)
 - [Physical Adversarial Patches on Object Detectors (Brown et al.)](https://arxiv.org/abs/1712.09665)
+- [Provael, VLA policy red-team harness (Apache-2.0)](https://github.com/provael/provael) , perturbs the instructions and observations a vision-language-action policy receives in simulation and reports an attack success rate with a 95% Wilson interval and a benign-control false-positive floor; emits SARIF and ships a GitHub Action, so a result can gate CI. Simulation only.
 
 ---
 
