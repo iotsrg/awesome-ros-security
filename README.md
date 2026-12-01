@@ -173,7 +173,7 @@ Learn more:
 - **[ChipWhisperer](https://www.newae.com/chipwhisperer)**: side-channel + glitching of robot MCUs.
 - **[Glasgow Interface Explorer](https://github.com/GlasgowEmbedded/glasgow)**: multi-protocol hardware tool.
 - **[CANalyse](https://github.com/KartheekLade/CANalyse)** / **[caringcaribou](https://github.com/CaringCaribou/caringcaribou)**: CAN/CANopen on industrial arms.
-- **[python-can](https://github.com/hardbyte/python-can)**: CAN scripting; works with SocketCAN, USB2CAN.
+- **[python-can](https://github.com/hardbyte/python-can)**: CAN scripting; works with SocketCAN, USB2CAN, CSS Electronics CANsub.
 - **[CANToolz](https://github.com/eik00d/CANToolz)**: framework for CAN bus auditing.
 - **[Flipper Zero](https://flipperzero.one/)**: RF/sub-GHz on tele-op links.
 - **[HackRF One](https://greatscottgadgets.com/hackrf/)**, **[RTL-SDR](https://www.rtl-sdr.com/)**, **[LimeSDR](https://limemicro.com/products/boards/limesdr/)**: SDR for drone/robot telemetry.
