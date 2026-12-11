@@ -188,6 +188,7 @@ Learn more:
 - **[Bandit](https://github.com/PyCQA/bandit)**: Python SAST for ROS Python nodes.
 - **[Snyk](https://snyk.io/)**: SCA on rosdep / pip / apt dependencies.
 - **[Trivy](https://github.com/aquasecurity/trivy)**: container scan for ROS Docker images.
+- **[WorldFlux Safety Gate Action](https://github.com/worldflux/safety-gate-action)**: GitHub Action wrapping worldflux-cli for offline ROS 2 .mcap safety regression diffs, SARIF 2.1.0 Code Scanning uploads, and tamper-evident EU 2023/1230 modification receipts.
 
 ### Fuzzing
 - **[AFL++](https://github.com/AFLplusplus/AFLplusplus)**, **[libFuzzer](https://llvm.org/docs/LibFuzzer.html)**: message parser fuzzing.
