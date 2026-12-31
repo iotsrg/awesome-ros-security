@@ -146,6 +146,7 @@ Learn more:
 | **Skyjack** | Classic Parrot AR.Drone hijack PoC | [samy.pl/skyjack](https://samy.pl/skyjack/) |
 | **Aircrack-ng** | Drone Wi-Fi de-auth, WPA capture | [aircrack-ng.org](https://www.aircrack-ng.org/) |
 | **GNU Radio** | SDR baseband for drone telemetry capture | [gnuradio.org](https://www.gnuradio.org/) |
+| **Hudhud** | Offline analysis of PX4, ArduPilot and MAVLink flight logs for signs of GNSS spoofing, jamming and command-link attacks | [github.com/farsecpk/hudhud](https://github.com/farsecpk/hudhud) |
 
 ### Exploitation Frameworks
 - **[Metasploit Framework](https://github.com/rapid7/metasploit-framework)**: general; a few ICS/robot modules.
